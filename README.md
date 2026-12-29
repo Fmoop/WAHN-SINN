@@ -2,7 +2,7 @@
 
 **Microverse – Synth | FMooP**
 
-WAHN&SINN is a compact, four-note paraphonic virtual-analog instrument for MPC and Force. Following ÜBEL&GEMEIN, it explores wide supersaw textures, FM, gritty basses, leads, pads and arpeggios in an original compact hardware-inspired interface.
+The second instrument in FMooP’s Microverse – Synth series. WAHN&SINN is a compact, four-note paraphonic virtual-analog instrument for MPC and Force. Following ÜBEL&GEMEIN, it explores wide supersaw textures, FM, gritty basses, leads, pads and arpeggios in an original compact hardware-inspired interface.
 
 ![WAHN&SINN B1012 OSC page (rendered plugin skin)](docs/screenshots/wahn-sinn.png)
 
