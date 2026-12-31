@@ -18,7 +18,7 @@ The second instrument in FMooP’s Microverse – Synth series. WAHN&SINN is a c
 
 Download the single `WAHN-SINN-1.0.1015-mpc-sdk.zip` asset from Releases. It contains the Akai SDK 1.2 plugin folder, ARM32 and ARM64 VST2 binaries, standalone skin files and factory presets. Open MPC Catalogue installation targets MPC OS 3.10.1 or later with External Plugin Support enabled. ARM32 is for Gen1 MPC/Force; ARM64 is for Gen2 MPC. This release is standalone-only; Windows binaries and desktop skins are not included.
 
-For manual standalone installation, extract the SDK archive and place the unmodified `FMooP - VST - WAHN&SINN` folder into the host's `VST2 Plugins` directory. Refresh the host's plugin list as required. Alternatively, once the entry is accepted and listed, use the Open MPC Plugin Manager.
+For installation, updates, backups and troubleshooting, follow the [updated B1015 installation guide (English / Deutsch)](INSTALL.md). Once the catalog update is available, the Open MPC Plugin Manager can install the appropriate architecture. The original, pre-checked SDK ZIP remains unchanged; the RC1 label in its embedded instructions is obsolete.
 
 ## Notes
 
