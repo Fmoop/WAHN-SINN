@@ -1,6 +1,6 @@
 # WAHN&SINN — Installation
 
-Version **1.0.1015 (B1015)** · FMooP Microverse – Synth
+Version **1.0.1016 (B1016)** · FMooP Microverse – Synth
 
 ## English
 
@@ -8,12 +8,12 @@ Version **1.0.1015 (B1015)** · FMooP Microverse – Synth
 
 - Akai Force (ARM32) or MPC One Gen 2 (ARM64), standalone.
 - Target firmware: 3.11.0. Catalog minimum: MPC OS 3.10.1; External Plugin Support must be enabled.
-- [Download the official SDK release](https://github.com/Fmoop/WAHN-SINN/releases/download/v1.0.1015/WAHN-SINN-1.0.1015-mpc-sdk.zip).
+- [Download the official SDK release](https://github.com/Fmoop/WAHN-SINN/releases/download/v1.0.1016/WAHN-SINN-1.0.1016-mpc-sdk.zip).
 - The archive contains both ARM binaries, six standalone touch pages, Q-Link mappings and 32 factory presets. No Windows DLL or desktop skin is included.
 
 ### Install or update
 
-**Open MPC Plugin Manager:** Once the catalog update is available, select WAHN&SINN and install or update to 1.0.1015. The manager uses the package for your device architecture.
+**Open MPC Plugin Manager:** Once the catalog update is available, select WAHN&SINN and install or update to 1.0.1016. The manager uses the package for your device architecture.
 
 **Manual installation:**
 
@@ -28,11 +28,11 @@ If the plugin fails to load, verify External Plugin Support and the folder struc
 
 ### Validation
 
-The developer approved B1015 for release. Strict SDK validation passed with zero errors and warnings; both ARM architectures passed the catalog conversion and `catalog_check.py --catalog` in the [official pre-check](https://github.com/open-mpc/mpc-vst-plugins/pull/2338#issuecomment-8241328980). This does not constitute a new device-specific hardware test record.
+FMooP confirmed [B1016 hardware tests](tested.json) on Akai Force and MPC One Gen 2 running firmware 3.11.0 on 2 January 2027. Strict SDK validation passed with zero errors and warnings. Both local Open MPC conversions passed the catalog checks. Each waveform selection should move the orange mark to the next major tick. Encoder sensitivity is unchanged.
 
 SHA-256 of the original release ZIP:
 
-`085d342b57cd23b64792acd267436476e5af766ced8c99be6d52920f17b2f4f9`
+`e3316374086b0d953c47124f8d6ebc90f6b0e4d4f5b8e97b87b566247d9a3789`
 
 ## Deutsch
 
@@ -40,12 +40,12 @@ SHA-256 of the original release ZIP:
 
 - Akai Force (ARM32) oder MPC One Gen 2 (ARM64) im Standalone-Betrieb.
 - Ziel-Firmware 3.11.0; Katalog-Mindestversion MPC OS 3.10.1. External Plugin Support muss aktiviert sein.
-- [Offizielles SDK-Release herunterladen](https://github.com/Fmoop/WAHN-SINN/releases/download/v1.0.1015/WAHN-SINN-1.0.1015-mpc-sdk.zip).
+- [Offizielles SDK-Release herunterladen](https://github.com/Fmoop/WAHN-SINN/releases/download/v1.0.1016/WAHN-SINN-1.0.1016-mpc-sdk.zip).
 - Enthalten sind beide ARM-Binärdateien, sechs Touchseiten, Q-Link-Zuordnungen und 32 Factory-Presets. Keine Windows-Version.
 
 ### Installation oder Update
 
-**Open MPC Plugin Manager:** Sobald das Katalog-Update verfügbar ist, WAHN&SINN auswählen und Version 1.0.1015 installieren bzw. aktualisieren.
+**Open MPC Plugin Manager:** Sobald das Katalog-Update verfügbar ist, WAHN&SINN auswählen und Version 1.0.1016 installieren bzw. aktualisieren.
 
 **Manuelle Installation:**
 
@@ -60,6 +60,6 @@ Bei Problemen External Plugin Support und die Ordnerstruktur prüfen. Bei Bedarf
 
 ### Prüfstatus
 
-B1015 ist vom Entwickler zur Veröffentlichung freigegeben. Die strikte SDK-Prüfung meldete keine Fehler oder Warnungen. Beide ARM-Konvertierungen und die Katalogprüfung waren erfolgreich ([Prüfnachweis](https://github.com/open-mpc/mpc-vst-plugins/pull/2338#issuecomment-8241328980)). Ein separates Hardwaretestprotokoll für B1015 liegt nicht vor.
+FMooP hat die erfolgreichen [Hardwaretests für B1016](tested.json) am 02.01.2027 auf Akai Force und MPC One Gen 2 mit Firmware 3.11.0 bestätigt. Die strikte SDK-Prüfung meldete keine Fehler oder Warnungen. Beide lokal konvertierten ARM-Pakete bestanden die Katalogprüfung. Pro ausgewählter Wellenform wechselt die orange Markierung zum nächsten Hauptstrich. Die Empfindlichkeit der physischen Q-Links bleibt unverändert.
 
-**Hinweis:** Die Bezeichnung RC1 in der ursprünglichen, eingebetteten Anleitung ist überholt. Diese Anleitung gilt für das finale Release 1.0.1015. Das bereits geprüfte SDK-ZIP bleibt unverändert.
+SHA-256 des SDK-ZIP: `e3316374086b0d953c47124f8d6ebc90f6b0e4d4f5b8e97b87b566247d9a3789`

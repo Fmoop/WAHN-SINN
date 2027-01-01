@@ -1,0 +1,51 @@
+{
+  "id": "wahn-sinn",
+  "name": "WAHN&SINN",
+  "manufacturer": "FMooP",
+  "version": "1.0.1016",
+  "tag": "v1.0.1016",
+  "license": "LicenseRef-Freeware",
+  "uid": "WhSn",
+  "kind": "instrument",
+  "format": "VST2",
+  "sdk": "1.2",
+  "target_firmware": "3.11.0",
+  "min_os": "3.10.1",
+  "package": "WAHN-SINN-1.0.1016-mpc-sdk.zip",
+  "sha256": "e3316374086b0d953c47124f8d6ebc90f6b0e4d4f5b8e97b87b566247d9a3789",
+  "screenshot": "docs/screenshots/wahn-sinn.png",
+  "screenshot_sha256": "40a3d7494d3af4b2d1610509dbbb0f5052cd3715e35f1d3893e0dbf3c71aa0c1",
+  "presets": 32,
+  "architectures": [
+    "armv7",
+    "aarch64"
+  ],
+  "validation": {
+    "sdk_strict": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "local_open_mpc_checks": {
+      "armv7": "pass",
+      "aarch64": "pass"
+    },
+    "dsp_checks_passed": 31,
+    "selector_positions": 54,
+    "host_sim": "Known mismatch: 9 UI-only slots are intentionally excluded from preset state. The separate 48-parameter sound-state test passed."
+  },
+  "hardware_report": "Developer-confirmed B1016 tests. Browser artwork was validated separately using SDK tools.",
+  "hardware": [
+    {
+      "device": "Akai Force",
+      "status": "pass",
+      "firmware": "3.11.0",
+      "date": "2027-01-02"
+    },
+    {
+      "device": "MPC One Gen2",
+      "status": "pass",
+      "firmware": "3.11.0",
+      "date": "2027-01-02"
+    }
+  ]
+}

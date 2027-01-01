@@ -2,7 +2,7 @@
 
 The second instrument in FMooP’s Microverse – Synth series. WAHN&SINN is a compact, four-note paraphonic virtual-analog instrument for MPC and Force. Following ÜBEL&GEMEIN, it explores wide supersaw textures, FM, gritty basses, leads, pads and arpeggios in an original compact hardware-inspired interface.
 
-![WAHN&SINN B1015 OSC page (rendered plugin skin)](docs/screenshots/wahn-sinn.png)
+![WAHN&SINN B1016 OSC page (rendered plugin skin)](docs/screenshots/wahn-sinn.png)
 
 ## Features
 
@@ -14,17 +14,19 @@ The second instrument in FMooP’s Microverse – Synth series. WAHN&SINN is a c
 - 32 original factory presets: bass, lead, pad, pluck, keys, experimental and drums.
 - Play via the host's pads or MIDI. No on-screen keyboard required.
 
-## Release 1.0.1015
+## Release 1.0.1016
 
-Download the single `WAHN-SINN-1.0.1015-mpc-sdk.zip` asset from Releases. It contains the Akai SDK 1.2 plugin folder, ARM32 and ARM64 VST2 binaries, standalone skin files and factory presets. Open MPC Catalogue installation targets MPC OS 3.10.1 or later with External Plugin Support enabled. ARM32 is for Gen1 MPC/Force; ARM64 is for Gen2 MPC. This release is standalone-only; Windows binaries and desktop skins are not included.
+[Download WAHN-SINN-1.0.1016-mpc-sdk.zip](https://github.com/Fmoop/WAHN-SINN/releases/download/v1.0.1016/WAHN-SINN-1.0.1016-mpc-sdk.zip). This standalone instrument targets Akai Force (ARM32) and MPC One Gen 2 (ARM64), firmware 3.11.0. The Open MPC Catalogue minimum is MPC OS 3.10.1 with External Plugin Support enabled. The package includes both ARM builds, six touch pages and 32 factory presets, without Windows or desktop binaries.
 
-For installation, updates, backups and troubleshooting, follow the [updated B1015 installation guide (English / Deutsch)](INSTALL.md). Once the catalog update is available, the Open MPC Plugin Manager can install the appropriate architecture. The original, pre-checked SDK ZIP remains unchanged; the RC1 label in its embedded instructions is obsolete.
+Each of the 15 selectors now has one major tick per choice. The orange tick follows the pointer: seven positions for OSC1 Wave and six for OSC2 Wave. This changes the display, not encoder sensitivity, sound, automation or preset data. New artwork identifies the plugin in Sounds and Track Edit.
+
+See [installation and updates (English / Deutsch)](INSTALL.md) for backup instructions and the release checksum.
 
 ## Notes
 
 The output is dual mono; there are no built-in effects. Host-tempo arpeggiation does not implement PPQ-grid lock. Internal ARP tempo is 120 BPM. Screen graphics are parameter-linked diagrams, not real-time audio scopes. The DAC model is mathematical, not a measured hardware emulation.
 
-B1015 was approved for release by the developer. The standalone package passed strict SDK structural validation with zero errors and warnings. This update includes corrected display margins and Q-Link response; it does not change the original DSP or factory presets. The validation is not a new platform-by-platform hardware certification.
+FMooP confirmed successful [B1016 hardware tests](tested.json) on Akai Force and MPC One Gen 2, both running firmware 3.11.0, on 2 January 2027. The standalone ZIP passed strict SDK 1.2 validation, including both browser images. Both converted architectures passed local Open MPC catalog checks. See [release metadata](docs/release-1.0.1016.json) for details.
 
 ## Support and license
 
